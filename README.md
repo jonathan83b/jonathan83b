@@ -45,6 +45,9 @@
   <a href="https://www.exclivo.com.br">
     <img src="https://img.shields.io/badge/EXCLIVO-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
+    <a href="https://www.linkedin.com/in/jonathan-b-609593a0/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
