@@ -1,76 +1,78 @@
-# `JONATHAN SILVA` 
+# JONATHAN BARBOSA
 
-<h1 align="center">JONATHAN SILVA</h1>
+<h1 align="center">JONATHAN BARBOSA<span>_</span></h1>
 
-<h3 align="center">SOFTWARE DEVELOPER IN PROGRESS</h3>
+<h3 align="center">SOFTWARE DEVELOPER IN TRAINING</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-DC2626?style=flat-square" />
-  <img src="https://img.shields.io/badge/BASED-BRAZIL-181717?style=flat-square" />
-  <img src="https://img.shields.io/badge/BRAND-EXCLIVO-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-00D9FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/ORIGIN-BRAZIL-111827?style=flat-square" />
 </p>
 
 <p align="center">
-  <b>IDEAS INTO CODE. CODE INTO SOLUTIONS.</b>
-</p>
-
----
-
-## `01` — TECH STACK
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,git,github,vscode,linux" />
+  <i>Transformando ideias em soluções digitais através da tecnologia.</i>
 </p>
 
 ---
 
-## `02` — ABOUT ME
+<h2 align="center">01 / TECHNOLOGIES & TOOLS</h2>
 
-```python
-class Jonathan:
-    def __init__(self):
-        self.role = "Developer in training"
-        self.focus = ["Web Development", "Full-Stack"]
-        self.languages = ["Python", "JavaScript"]
-        self.brand = "EXCLIVO"
-
-    def objective(self):
-        return "Building digital solutions"
-```
-
-- Desenvolvimento de aplicações web
-- Criação de projetos e sistemas próprios
-- Aprendizado contínuo em tecnologia
-- Desenvolvimento de soluções com EXCLIVO
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,git,github,vscode,linux&theme=dark" />
+</p>
 
 ---
 
-## `03` — SELECTED PROJECTS
+<h2 align="center">02 / ABOUT ME</h2>
 
-**EXCLIVO**
+<p align="center">
+  Desenvolvedor em formação, apaixonado por tecnologia e criação de soluções digitais.
+</p>
 
-Digital solutions, websites and technology projects.
-
-[Explore my repositories](https://github.com/jonathan83b)
+- `01` — Estudando programação e desenvolvimento Full-Stack.
+- `02` — Desenvolvendo sites, aplicações e sistemas.
+- `03` — Criador de projetos da marca EXCLIVO.
+- `04` — Sempre explorando novas tecnologias e possibilidades.
 
 ---
 
-## `04` — CONNECT
+<h2 align="center">03 / PROJECTS</h2>
+
+<p align="center">
+  <a href="https://github.com/jonathan83b?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-080B12?style=for-the-badge&logo=github&logoColor=00D9FF" />
+  </a>
+</p>
+
+<h3 align="center">EXCLIVO<span>_</span></h3>
+
+<p align="center">
+  DIGITAL SOLUTIONS • WEB DEVELOPMENT • TECHNOLOGY
+</p>
+
+---
+
+<h2 align="center">04 / CONNECT WITH ME</h2>
 
 <p align="center">
   <a href="https://github.com/jonathan83b">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/jonathan-b-609593a0/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-080B12?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
   <a href="https://www.exclivo.com.br">
-    <img src="https://img.shields.io/badge/EXCLIVO-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXCLIVO-080B12?style=for-the-badge&logo=googlechrome&logoColor=00D9FF" />
+  </a>
+  <a href="https://www.linkedin.com/in/jonathan-b-609593a0/">
+    <img src="https://img.shields.io/badge/LINKEDIN-080B12?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <b>EXCLIVO</b> — BUILD. CREATE. EVOLVE.
+  <img src="https://img.shields.io/badge/EXCLIVO-BUILD_THE_FUTURE-080B12?style=flat-square&labelColor=080B12" />
+</p>
+
+<p align="center">
+  <sub>CODE • CREATE • INNOVATE • EVOLVE</sub>
 </p>
