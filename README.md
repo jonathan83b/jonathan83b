@@ -27,7 +27,7 @@
 <h2 align="center">02 / ABOUT ME</h2>
 
 <p align="center">
-  Desenvolvedor em formação, apaixonado por tecnologia e criação de soluções digitais.
+  Desenvolvedor Full-Stack, apaixonado por tecnologia e criação de soluções digitais.
 </p>
 
 - `01` — Estudando programação e desenvolvimento Full-Stack.
