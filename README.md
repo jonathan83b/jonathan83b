@@ -2,16 +2,17 @@
 
 <h1 align="center">JONATHAN SILVA<span>_</span></h1>
 
-<h3 align="center">SOFTWARE DEVELOPER IN TRAINING</h3>
+<h3 align="center">SOFTWARE DEVELOPER | AI DEVELOPER</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-LEARNING-00D9FF?style=flat-square" />
   <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL--INTELLIGENCE-111827?style=flat-square" />
   <img src="https://img.shields.io/badge/ORIGIN-BRAZIL-111827?style=flat-square" />
 </p>
 
 <p align="center">
-  <i>Transformando ideias em soluções digitais através da tecnologia.</i>
+  <i>Transformando ideias em soluções digitais através da tecnologia e inteligência artificial.</i>
 </p>
 
 ---
@@ -22,22 +23,41 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,git,github,vscode,linux&theme=dark" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-ARTIFICIAL_INTELLIGENCE-00D9FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM-LANGUAGE_MODELS-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/AUTOMATION-SMART_SYSTEMS-111827?style=flat-square" />
+</p>
+
 ---
 
 <h2 align="center">02 / ABOUT ME</h2>
 
 <p align="center">
-  Desenvolvedor Full-Stack, apaixonado por tecnologia e criação de soluções digitais.
+  Desenvolvedor em formação, interessado em desenvolvimento de software, inteligência artificial e criação de soluções tecnológicas.
 </p>
 
 - `01` — Estudando programação e desenvolvimento Full-Stack.
-- `02` — Desenvolvendo sites, aplicações e sistemas.
-- `03` — Criador de projetos da marca EXCLIVO.
-- `04` — Sempre explorando novas tecnologias e possibilidades.
+- `02` — Explorando Inteligência Artificial, LLMs e agentes inteligentes.
+- `03` — Desenvolvendo sites, aplicações e sistemas.
+- `04` — Criador de projetos e soluções da marca EXCLIVO.
+- `05` — Explorando automação, integração de APIs e modelos locais de IA.
 
 ---
 
-<h2 align="center">03 / PROJECTS</h2>
+<h2 align="center">03 / AREAS OF INTEREST</h2>
+
+<p align="center">
+  SOFTWARE DEVELOPMENT • ARTIFICIAL INTELLIGENCE
+</p>
+
+<p align="center">
+  FULL-STACK • AI DEVELOPMENT • AUTOMATION • LLMs
+</p>
+
+---
+
+<h2 align="center">04 / PROJECTS</h2>
 
 <p align="center">
   <a href="https://github.com/jonathan83b?tab=repositories">
@@ -48,12 +68,12 @@
 <h3 align="center">EXCLIVO<span>_</span></h3>
 
 <p align="center">
-  DIGITAL SOLUTIONS • WEB DEVELOPMENT • TECHNOLOGY
+  DIGITAL SOLUTIONS • WEB DEVELOPMENT • ARTIFICIAL INTELLIGENCE
 </p>
 
 ---
 
-<h2 align="center">04 / CONNECT WITH ME</h2>
+<h2 align="center">05 / CONNECT WITH ME</h2>
 
 <p align="center">
   <a href="https://github.com/jonathan83b">
@@ -70,9 +90,4 @@
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EXCLIVO-BUILD_THE_FUTURE-080B12?style=flat-square&labelColor=080B12" />
-</p>
-
-<p align="center">
-  <sub>CODE • CREATE • INNOVATE • EVOLVE</sub>
-</p>
+  <img src="https://img.shields.io/badge/EXCLIVO-BUILD_THE_FUTURE-080B12?style=flat
